@@ -11,8 +11,6 @@
   </p>
 </div>
 
----
-
 ## 📋 Table of Contents
 
 - [✨ Features](#-features)
@@ -22,9 +20,6 @@
 - [📜 Scripts](#-scripts)
 - [🔌 API](#-api)
 - [📁 Project Structure](#-project-structure)
-- [🚢 Deployment](#-deployment)
-
----
 
 ## ✨ Features
 
@@ -40,8 +35,6 @@
 - ⌨️ **Command Palette** — quick navigation and actions
 - 🔐 **Auth** — login / register / forgot-password flow with role-based demo accounts
 
----
-
 ## 🛠️ Tech Stack
 
 | Layer      | Technology                                          |
@@ -51,8 +44,6 @@
 | 🖥️ Backend  | Express (ESM) serving API + static build            |
 | 🧠 AI       | Google Gemini (`@google/genai`) via `/api/analyst`  |
 | 📦 Package  | Bun (`bun.lock`) — npm also works                   |
-
----
 
 ## 🚀 Getting Started
 
@@ -87,16 +78,12 @@ npm run dev
 
 🌐 Open http://localhost:3000
 
----
-
 ## 👥 Demo Accounts
 
 | 👤 Role               | 📧 Email                           | 🔑 Password     |
 | --------------------- | ---------------------------------- | --------------- |
 | Operations Director   | elena.park@franchaflow.io          | `Password123!`  |
 | Regional Manager      | marcus.holloway@franchaflow.io     | `Password123!`  |
-
----
 
 ## 📜 Scripts
 
@@ -108,8 +95,6 @@ npm run dev
 | `npm run preview`     | Preview the production build locally    |
 | `npm run lint`        | Type-check with `tsc --noEmit`          |
 
----
-
 ## 🔌 API
 
 | 🌐 Endpoint           | 📤 Method | 📝 Description                                        |
@@ -118,8 +103,6 @@ npm run dev
 | `/api/analyst`        | POST      | Ask the AI Analyst a question about franchise data    |
 
 `POST /api/analyst` accepts `{ prompt, context, history }` and returns `{ answer }`.
-
----
 
 ## 📁 Project Structure
 
@@ -134,19 +117,6 @@ src/
 server.ts          🖥️ Express server + Gemini AI proxy
 ```
 
----
-
-## 🚢 Deployment
-
-```bash
-npm run build
-NODE_ENV=production npm start
-```
-
-Set `PORT` and `GEMINI_API_KEY` in your hosting environment. 🌐
-
----
-
 <div align="center">
-  <p>Made with ❤️ by <a href="https://github.com/Tanya-garg10">Tanya Garg</a></p>
+  <p>Made with ❤️ by Tanya Garg</p>
 </div>

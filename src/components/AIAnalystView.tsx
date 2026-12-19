@@ -3,6 +3,7 @@ import { Send, Sparkles, AlertCircle, RotateCcw } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { AnalystMessage } from '../types';
 import { buildAnalystSnapshot, formatMoney } from '../utils/analytics';
+import { MarkdownText } from './MarkdownText';
 import { PageHeader } from './shared';
 
 const SUGGESTIONS = [
@@ -150,7 +151,11 @@ export function AIAnalystView() {
                         <span>Analyst Error</span>
                       </div>
                     )}
-                    <div className="whitespace-pre-wrap">{m.content}</div>
+                    {m.role === 'user' || m.error ? (
+                      <div className="whitespace-pre-wrap">{m.content}</div>
+                    ) : (
+                      <MarkdownText content={m.content} />
+                    )}
                     <p className={`mt-1.5 text-[10px] ${m.role === 'user' ? 'text-white/60' : 'text-[#A1A1AA]'}`}>
                       {m.timestamp}
                     </p>
